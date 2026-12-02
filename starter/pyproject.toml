@@ -13,6 +13,7 @@ dependencies = [
     "nest-asyncio>=1.6.0",
     "playwright>=1.58.0",
     "strands-agents>=1.28.0",
-    "strands-agents-tools>=0.2.21",
+    # strands_tools.browser was removed in 0.9.0; the rubric requires AgentCoreBrowser.
+    "strands-agents-tools>=0.8.12,<0.9.0",
     "urllib3>=2.6.3",
 ]
